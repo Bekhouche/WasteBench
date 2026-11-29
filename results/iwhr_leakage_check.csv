@@ -1,0 +1,5 @@
+model,test_split,n_images,map50,map50_95
+yolo26s,full,450,0.914,0.673
+yolo26s,clean,424,0.926,0.687
+rfdetr-small,full,450,0.914,0.666
+rfdetr-small,clean,424,0.926,0.678

@@ -1,0 +1,11 @@
+held_out_dataset,model,level,split,n_instances,precision,recall,map50,map50_95
+warp,yolo26s,level0,test,1551,0.177,0.242,0.105,0.049
+warp,yolo26s,level1,test,1551,0.355,0.173,0.086,0.045
+sortwaste,yolo26s,level0,test,12618,0.663,0.65,0.696,0.472
+zerowaste,yolo26s,level0,test,5077,0.21,0.319,0.138,0.083
+taco,yolo26s,level0,test,651,0.401,0.258,0.219,0.145
+uavvaste,yolo26s,level0,test,340,0.667,0.568,0.577,0.267
+iwhr_floater,yolo26s,level0,test,3586,0.726,0.431,0.472,0.309
+sortwaste,yolo26s,level1,test,12618,0.411,0.353,0.304,0.209
+zerowaste,yolo26s,level1,test,5077,0.216,0.183,0.094,0.064
+taco,yolo26s,level1,test,548,0.131,0.038,0.026,0.017

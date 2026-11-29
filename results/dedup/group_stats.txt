@@ -1,0 +1,7 @@
+images hashed: 18010, hash bits: 64
+cross-dataset groups: 0
+within-dataset groups: 98, images in them: 230
+group sizes: {2: 85, 3: 6, 4: 1, 5: 3, 6: 1, 7: 1, 10: 1}
+cross-split: 49 groups, 126 images, sizes {2: 38, 3: 5, 4: 1, 5: 3, 6: 1, 10: 1}, by dataset {'zerowaste': 3, 'warp': 9, 'iwhr_floater': 37}
+same-split: 49 groups, 104 images, sizes {2: 47, 3: 1, 7: 1}, by dataset {'sortwaste': 2, 'zerowaste': 4, 'taco': 2, 'iwhr_floater': 41}
+DONE

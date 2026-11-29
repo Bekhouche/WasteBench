@@ -1,0 +1,9 @@
+# envs/s4: OWLv2, Grounding DINO, Qwen3-VL
+transformers==5.19.0
+accelerate==1.15.0
+torch==2.7.1
+torchvision==0.22.1
+pycocotools==2.0.11
+numpy==2.2.6
+scipy==1.15.3
+pillow==12.3.0

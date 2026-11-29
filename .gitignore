@@ -1,0 +1,14 @@
+__pycache__/
+*.pyc
+envs/
+runs/
+weights/
+*.pt
+*.pth
+*.ts
+yolo_exports*/
+logs/
+tokens.txt
+.env
+data/
+figures/

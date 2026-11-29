@@ -1,0 +1,14 @@
+model,device,precision,latency_ms_mean,latency_ms_median,latency_ms_std,throughput_fps,peak_memory_mb,power_draw_w
+yolo26s,cpu,fp32,44.879,44.658,1.755,22.39,781.4,
+yolo26s,cuda,fp32,11.685,11.528,0.473,86.75,98.4,28.39
+yolo26s,cuda,fp16,18.841,17.365,3.814,57.59,104.6,31.05
+fasterrcnn-r50fpn,cpu,fp32,1383.847,1312.873,231.068,0.76,1838.2,
+fasterrcnn-r50fpn,cuda,fp32,69.841,68.765,4.456,14.54,708.4,68.15
+fasterrcnn-r50fpn,cuda,fp16,43.336,38.964,8.544,25.66,390.5,60.23
+yolo26s,cpu,int8,155.142,153.708,7.513,6.51,876.4,
+rfdetr-small,cpu,fp32,149.36,133.482,52.261,7.49,1187.1,
+rfdetr-small,cuda,fp32,18.182,17.051,2.679,58.65,331.1,35.33
+rfdetr-small,cuda,fp16,21.781,21.053,2.182,47.5,380.0,34.1
+owlv2-base,cpu,fp32,1722.644,1649.337,411.897,0.61,1941.3,
+owlv2-base,cuda,fp32,282.268,276.982,27.821,3.61,817.3,54.7
+owlv2-base,cuda,fp16,172.719,166.474,31.716,6.01,426.0,39.61

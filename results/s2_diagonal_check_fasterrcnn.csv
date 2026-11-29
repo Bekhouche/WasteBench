@@ -1,0 +1,11 @@
+train_dataset,test_dataset,model,level,split,n_images,n_instances,precision,recall,map50,map50_95
+sortwaste,sortwaste,fasterrcnn-r50fpn,level0,test,776,12618,,0.759,0.894,0.671
+zerowaste,zerowaste,fasterrcnn-r50fpn,level0,test,929,5077,,0.689,0.627,0.424
+warp,warp,fasterrcnn-r50fpn,level0,test,522,1551,,0.68,0.756,0.551
+taco,taco,fasterrcnn-r50fpn,level0,test,200,651,,0.491,0.475,0.332
+uavvaste,uavvaste,fasterrcnn-r50fpn,level0,test,88,340,,0.559,0.763,0.431
+iwhr_floater,iwhr_floater,fasterrcnn-r50fpn,level0,test,450,3585,,0.698,0.894,0.635
+sortwaste,sortwaste,fasterrcnn-r50fpn,level1,test,776,12618,,0.558,0.556,0.41
+zerowaste,zerowaste,fasterrcnn-r50fpn,level1,test,929,5077,,0.569,0.499,0.334
+warp,warp,fasterrcnn-r50fpn,level1,test,522,1551,,0.503,0.551,0.393
+taco,taco,fasterrcnn-r50fpn,level1,test,200,548,,0.321,0.19,0.136

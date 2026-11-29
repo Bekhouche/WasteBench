@@ -1,0 +1,11 @@
+held_out_dataset,model,level,split,n_images,n_instances,precision,recall,map50,map50_95
+sortwaste,rfdetr-small,level0,test,776,12618,0.72,0.735,0.791,0.555
+uavvaste,rfdetr-small,level0,test,88,340,0.487,0.638,0.48,0.199
+warp,rfdetr-small,level0,test,522,1551,0.252,0.444,0.217,0.113
+zerowaste,rfdetr-small,level0,test,929,5077,0.282,0.317,0.217,0.149
+iwhr_floater,rfdetr-small,level0,test,450,3586,0.799,0.596,0.625,0.412
+taco,rfdetr-small,level0,test,200,651,0.767,0.313,0.39,0.279
+sortwaste,rfdetr-small,level1,test,776,12618,0.489,0.426,0.441,0.313
+zerowaste,rfdetr-small,level1,test,929,5077,0.284,0.346,0.243,0.167
+taco,rfdetr-small,level1,test,200,548,0.255,0.115,0.098,0.076
+warp,rfdetr-small,level1,test,522,1551,0.208,0.25,0.142,0.079

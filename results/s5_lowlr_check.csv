@@ -1,0 +1,3 @@
+dataset,model,level,k,optimizer,lr0,epochs_run,best_epoch,split,n_instances,precision,recall,map50,map50_95
+sortwaste,yolo26s,level0,10,AdamW,0.0002,50,41,test,12618,0.701,0.764,0.783,0.56
+sortwaste,yolo26s,level1,10,AdamW,0.00011100000000000001,50,41,test,12618,0.421,0.437,0.382,0.266

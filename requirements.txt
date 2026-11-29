@@ -1,0 +1,13 @@
+# Main environment: YOLO26-s, Faster R-CNN, YOLOE, data tools, bootstrap, figures
+ultralytics==8.4.171
+torch==2.7.1
+torchvision==0.22.1
+pycocotools==2.0.10
+numpy==2.2.6
+pandas==2.2.3
+scipy==1.15.3
+pillow==10.4.0
+opencv-python==4.11.0.86
+matplotlib==3.10.1
+ImageHash==4.3.2
+huggingface_hub>=0.20

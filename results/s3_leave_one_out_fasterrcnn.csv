@@ -1,0 +1,7 @@
+dataset,model,level,split,n_instances,precision,recall,map50,map50_95,counting_mae
+s3_loo_zerowaste,fasterrcnn-r50fpn,level0,test,5077,,0.388,0.132,0.076,
+s3_loo_warp,fasterrcnn-r50fpn,level0,test,1551,,0.524,0.342,0.177,
+s3_loo_sortwaste,fasterrcnn-r50fpn,level0,test,12618,,0.629,0.675,0.461,
+s3_loo_taco,fasterrcnn-r50fpn,level0,test,651,,0.332,0.299,0.217,
+s3_loo_uavvaste,fasterrcnn-r50fpn,level0,test,340,,0.405,0.608,0.271,
+s3_loo_iwhr_floater,fasterrcnn-r50fpn,level0,test,3585,,0.475,0.579,0.383,
