@@ -1,5 +1,7 @@
 # WasteBench
 
+[![arXiv](https://img.shields.io/badge/arXiv-2611.39536-b31b1b.svg)](https://arxiv.org/abs/2611.39536)
+
 Code of WasteBench, a cross-domain benchmark for waste detection: six public datasets under one two-level taxonomy (Level 0: waste; Level 1: plastic, paper/cardboard, metal, glass, other), fixed splits, and five evaluation settings:
 
 | Setting | Question |
@@ -103,7 +105,16 @@ Scripts kept for the record but not behind the paper's tables: `eval_s4_yoloe.py
 
 ## Citation
 
-If you use WasteBench, please cite the WasteBench paper (the reference will be added on publication) and the original paper of every dataset you use.
+If you use WasteBench, please cite the WasteBench paper ([arXiv:2611.39536](https://arxiv.org/abs/2611.39536)) and the original paper of every dataset you use.
+
+```bibtex
+@article{bekhouche2026wastebench,
+  title   = {{WasteBench}: A Cross-Domain Benchmark for Waste Detection Across Conveyor, Litter, Aerial and Water Domains},
+  author  = {Bekhouche, Salah Eddine and Zidi, Fadi Abdeladhim and Djouamaa, Ahmed Marouane and Sellam, Abdellah Zakaria and Dornaika, Fadi and Distante, Cosimo and Hadid, Abdenour},
+  journal = {arXiv preprint arXiv:2611.39536},
+  year    = {2026}
+}
+```
 
 ## License
 
